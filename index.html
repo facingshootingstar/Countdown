@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Countdown — Event Timer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">⏰ Count<span class="accent">down</span></h1>
+    <div class="setup">
+        <input type="text" id="event-name" class="input" placeholder="Event name..." value="New Year 2027">
+        <input type="datetime-local" id="event-date" class="input">
+        <button class="btn btn-primary" onclick="startCountdown()">🚀 Start</button>
+    </div>
+    <div class="timer-display hidden" id="timer-display">
+        <h2 class="event-title" id="event-title">—</h2>
+        <div class="timer-grid">
+            <div class="timer-unit"><span class="timer-val" id="days">00</span><span class="timer-label">Days</span></div>
+            <div class="timer-sep">:</div>
+            <div class="timer-unit"><span class="timer-val" id="hours">00</span><span class="timer-label">Hours</span></div>
+            <div class="timer-sep">:</div>
+            <div class="timer-unit"><span class="timer-val" id="mins">00</span><span class="timer-label">Minutes</span></div>
+            <div class="timer-sep">:</div>
+            <div class="timer-unit"><span class="timer-val" id="secs">00</span><span class="timer-label">Seconds</span></div>
+        </div>
+        <div class="progress-bar"><div class="progress" id="progress"></div></div>
+        <div class="meta" id="meta"></div>
+        <button class="btn btn-sm" onclick="resetCountdown()">🔄 Reset</button>
+    </div>
+    <div class="saved-list" id="saved-list"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
